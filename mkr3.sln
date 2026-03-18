@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mkr3", "mkr3\mkr3.csproj", "{90609E9B-4490-46B0-A566-F6C03C386487}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90609E9B-4490-46B0-A566-F6C03C386487}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90609E9B-4490-46B0-A566-F6C03C386487}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90609E9B-4490-46B0-A566-F6C03C386487}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90609E9B-4490-46B0-A566-F6C03C386487}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D8EF3D39-EF66-44CF-A9A1-98468FF2D415}
+	EndGlobalSection
+EndGlobal
